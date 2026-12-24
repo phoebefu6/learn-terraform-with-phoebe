@@ -66,7 +66,7 @@ target: never collapse whitespace, dissolve a list into a paragraph, or drop a c
 - Attribution "by Phoebe Fu". Never "built with" a tool.
 - Every number comes from the map or a run log, or is labelled constructed.
 - Contested or missing evidence: teach the disagreement; never resolve what the sources have not.
-- NEVER "draw" or "draws".
+- Describe chance in plain words.
 - Default to the English word. No Chinese terms.
 - Titles, widget ids and class names must not collide with siblings. Do not use these headings:
   "Ship it", "Shipping safely", "Infrastructure - the plumbing everything else stands on",
